@@ -76,6 +76,9 @@ Interview-style problems from **LeetCode SQL 50** and **DataLemur**, solved in P
 | 2 | [Histogram of Tweets](postgres/week-02/histogram_of_tweets.sql) | DataLemur | CTE + two-level GROUP BY |
 | 2 | [Laptop vs. Mobile Viewership](postgres/week-02/laptop_vs_mobile_viewership.sql) | DataLemur | Conditional aggregation |
 | 2 | [Queries Quality and Percentage](postgres/week-02/queries_quality_and_percentage.sql) | LeetCode #1211 | AVG + CASE WHEN + casting |
+| 4 | [Fix Names in a Table](postgres/week-04/fix_names_in_a_table.sql) | LeetCode #1667 | String functions |
+| 4 | [Average Post Hiatus (Part 1)](postgres/week-04/average_post_hiatus.sql) | DataLemur | MIN/MAX + date arithmetic |
+| 4 | [Confirmation Rate](postgres/week-04/confirmation_rate.sql) | LeetCode #1934 | LEFT JOIN + AVG(CASE WHEN) |
 
 ---
 
@@ -99,7 +102,8 @@ sql-learning-journey/
 │
 └── postgres/
     ├── week-01/   ← one .sql per problem
-    └── week-02/
+    ├── week-02/
+    └── week-04/
 ```
 
 ---
